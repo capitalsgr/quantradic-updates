@@ -1,0 +1,3 @@
+version=21.6
+url=https://whop.com/quantradic-2/quantradic-pro/
+note=Update notification added: the terminal now tells you when a new version is released.
