@@ -1,3 +1,3 @@
 version=21.6
 url=https://whop.com/quantradic-2/quantradic-pro/
-note=Update notification added: the terminal now tells you when a new version is released.
+note=New: update alerts. The terminal now tells you in MetaTrader 5 and on the dashboard when a new version is released. Only the version number is checked; no account data is sent. Your settings and license key stay unchanged.
