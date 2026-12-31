@@ -1,3 +1,3 @@
-version=21.6
+version=21.7
 url=https://whop.com/quantradic-2/quantradic-pro/
-note=New: update alerts. The terminal now tells you in MetaTrader 5 and on the dashboard when a new version is released. Only the version number is checked; no account data is sent. Your settings and license key stay unchanged.
+note=New in Drawdown Analysis: every fall is now listed as its own drawdown, from the high to the bottom where the recovery starts. The table shows up to 100 drawdowns instead of 7. The chart, your settings and your license key stay unchanged.
